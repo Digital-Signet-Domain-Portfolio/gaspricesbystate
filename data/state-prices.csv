@@ -1,0 +1,52 @@
+state,abbr,slug,padd,regular_price,regular_basis,regular_eia_area,regular_series,diesel_price,diesel_basis,diesel_eia_area,diesel_series,survey_week
+Connecticut,CT,connecticut,1,3.411,region,New England (PADD 1A),EMM_EPMR_PTE_R1X_DPG,5.636,region,New England (PADD 1A),EMD_EPD2D_PTE_R1X_DPG,2026-12-14
+Maine,ME,maine,1,3.411,region,New England (PADD 1A),EMM_EPMR_PTE_R1X_DPG,5.636,region,New England (PADD 1A),EMD_EPD2D_PTE_R1X_DPG,2026-12-14
+Massachusetts,MA,massachusetts,1,3.354,state,Massachusetts,EMM_EPMR_PTE_SMA_DPG,5.636,region,New England (PADD 1A),EMD_EPD2D_PTE_R1X_DPG,2026-12-14
+New Hampshire,NH,new-hampshire,1,3.411,region,New England (PADD 1A),EMM_EPMR_PTE_R1X_DPG,5.636,region,New England (PADD 1A),EMD_EPD2D_PTE_R1X_DPG,2026-12-14
+Rhode Island,RI,rhode-island,1,3.411,region,New England (PADD 1A),EMM_EPMR_PTE_R1X_DPG,5.636,region,New England (PADD 1A),EMD_EPD2D_PTE_R1X_DPG,2026-12-14
+Vermont,VT,vermont,1,3.411,region,New England (PADD 1A),EMM_EPMR_PTE_R1X_DPG,5.636,region,New England (PADD 1A),EMD_EPD2D_PTE_R1X_DPG,2026-12-14
+Delaware,DE,delaware,1,3.603,region,Central Atlantic (PADD 1B),EMM_EPMR_PTE_R1Y_DPG,5.675,region,Central Atlantic (PADD 1B),EMD_EPD2D_PTE_R1Y_DPG,2026-12-14
+District of Columbia,DC,district-of-columbia,1,3.603,region,Central Atlantic (PADD 1B),EMM_EPMR_PTE_R1Y_DPG,5.675,region,Central Atlantic (PADD 1B),EMD_EPD2D_PTE_R1Y_DPG,2026-12-14
+Maryland,MD,maryland,1,3.603,region,Central Atlantic (PADD 1B),EMM_EPMR_PTE_R1Y_DPG,5.675,region,Central Atlantic (PADD 1B),EMD_EPD2D_PTE_R1Y_DPG,2026-12-14
+New Jersey,NJ,new-jersey,1,3.603,region,Central Atlantic (PADD 1B),EMM_EPMR_PTE_R1Y_DPG,5.675,region,Central Atlantic (PADD 1B),EMD_EPD2D_PTE_R1Y_DPG,2026-12-14
+New York,NY,new-york,1,3.601,state,New York,EMM_EPMR_PTE_SNY_DPG,5.675,region,Central Atlantic (PADD 1B),EMD_EPD2D_PTE_R1Y_DPG,2026-12-14
+Pennsylvania,PA,pennsylvania,1,3.603,region,Central Atlantic (PADD 1B),EMM_EPMR_PTE_R1Y_DPG,5.675,region,Central Atlantic (PADD 1B),EMD_EPD2D_PTE_R1Y_DPG,2026-12-14
+Florida,FL,florida,1,3.261,state,Florida,EMM_EPMR_PTE_SFL_DPG,4.913,region,Lower Atlantic (PADD 1C),EMD_EPD2D_PTE_R1Z_DPG,2026-12-14
+Georgia,GA,georgia,1,3.172,region,Lower Atlantic (PADD 1C),EMM_EPMR_PTE_R1Z_DPG,4.913,region,Lower Atlantic (PADD 1C),EMD_EPD2D_PTE_R1Z_DPG,2026-12-14
+North Carolina,NC,north-carolina,1,3.172,region,Lower Atlantic (PADD 1C),EMM_EPMR_PTE_R1Z_DPG,4.913,region,Lower Atlantic (PADD 1C),EMD_EPD2D_PTE_R1Z_DPG,2026-12-14
+South Carolina,SC,south-carolina,1,3.172,region,Lower Atlantic (PADD 1C),EMM_EPMR_PTE_R1Z_DPG,4.913,region,Lower Atlantic (PADD 1C),EMD_EPD2D_PTE_R1Z_DPG,2026-12-14
+Virginia,VA,virginia,1,3.172,region,Lower Atlantic (PADD 1C),EMM_EPMR_PTE_R1Z_DPG,4.913,region,Lower Atlantic (PADD 1C),EMD_EPD2D_PTE_R1Z_DPG,2026-12-14
+West Virginia,WV,west-virginia,1,3.172,region,Lower Atlantic (PADD 1C),EMM_EPMR_PTE_R1Z_DPG,4.913,region,Lower Atlantic (PADD 1C),EMD_EPD2D_PTE_R1Z_DPG,2026-12-14
+Illinois,IL,illinois,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Indiana,IN,indiana,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Iowa,IA,iowa,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Kansas,KS,kansas,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Kentucky,KY,kentucky,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Michigan,MI,michigan,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Minnesota,MN,minnesota,2,3.076,state,Minnesota,EMM_EPMR_PTE_SMN_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Missouri,MO,missouri,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Nebraska,NE,nebraska,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+North Dakota,ND,north-dakota,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Ohio,OH,ohio,2,2.831,state,Ohio,EMM_EPMR_PTE_SOH_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Oklahoma,OK,oklahoma,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+South Dakota,SD,south-dakota,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Tennessee,TN,tennessee,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Wisconsin,WI,wisconsin,2,3.13,region,Midwest (PADD 2),EMM_EPMR_PTE_R20_DPG,4.828,region,Midwest (PADD 2),EMD_EPD2D_PTE_R20_DPG,2026-12-14
+Alabama,AL,alabama,3,2.944,region,Gulf Coast (PADD 3),EMM_EPMR_PTE_R30_DPG,4.713,region,Gulf Coast (PADD 3),EMD_EPD2D_PTE_R30_DPG,2026-12-14
+Arkansas,AR,arkansas,3,2.944,region,Gulf Coast (PADD 3),EMM_EPMR_PTE_R30_DPG,4.713,region,Gulf Coast (PADD 3),EMD_EPD2D_PTE_R30_DPG,2026-12-14
+Louisiana,LA,louisiana,3,2.944,region,Gulf Coast (PADD 3),EMM_EPMR_PTE_R30_DPG,4.713,region,Gulf Coast (PADD 3),EMD_EPD2D_PTE_R30_DPG,2026-12-14
+Mississippi,MS,mississippi,3,2.944,region,Gulf Coast (PADD 3),EMM_EPMR_PTE_R30_DPG,4.713,region,Gulf Coast (PADD 3),EMD_EPD2D_PTE_R30_DPG,2026-12-14
+New Mexico,NM,new-mexico,3,2.944,region,Gulf Coast (PADD 3),EMM_EPMR_PTE_R30_DPG,4.713,region,Gulf Coast (PADD 3),EMD_EPD2D_PTE_R30_DPG,2026-12-14
+Texas,TX,texas,3,2.886,state,Texas,EMM_EPMR_PTE_STX_DPG,4.713,region,Gulf Coast (PADD 3),EMD_EPD2D_PTE_R30_DPG,2026-12-14
+Colorado,CO,colorado,4,2.988,state,Colorado,EMM_EPMR_PTE_SCO_DPG,4.892,region,Rocky Mountain (PADD 4),EMD_EPD2D_PTE_R40_DPG,2026-12-14
+Idaho,ID,idaho,4,3.098,region,Rocky Mountain (PADD 4),EMM_EPMR_PTE_R40_DPG,4.892,region,Rocky Mountain (PADD 4),EMD_EPD2D_PTE_R40_DPG,2026-12-14
+Montana,MT,montana,4,3.098,region,Rocky Mountain (PADD 4),EMM_EPMR_PTE_R40_DPG,4.892,region,Rocky Mountain (PADD 4),EMD_EPD2D_PTE_R40_DPG,2026-12-14
+Utah,UT,utah,4,3.098,region,Rocky Mountain (PADD 4),EMM_EPMR_PTE_R40_DPG,4.892,region,Rocky Mountain (PADD 4),EMD_EPD2D_PTE_R40_DPG,2026-12-14
+Wyoming,WY,wyoming,4,3.098,region,Rocky Mountain (PADD 4),EMM_EPMR_PTE_R40_DPG,4.892,region,Rocky Mountain (PADD 4),EMD_EPD2D_PTE_R40_DPG,2026-12-14
+Alaska,AK,alaska,5,3.916,region,West Coast less California,EMM_EPMR_PTE_R5XCA_DPG,5.35,region,West Coast less California,EMD_EPD2D_PTE_R5XCA_DPG,2026-12-14
+Arizona,AZ,arizona,5,3.916,region,West Coast less California,EMM_EPMR_PTE_R5XCA_DPG,5.35,region,West Coast less California,EMD_EPD2D_PTE_R5XCA_DPG,2026-12-14
+California,CA,california,5,5.051,state,California,EMM_EPMR_PTE_SCA_DPG,6.522,state,California,EMD_EPD2D_PTE_SCA_DPG,2026-12-14
+Hawaii,HI,hawaii,5,3.916,region,West Coast less California,EMM_EPMR_PTE_R5XCA_DPG,5.35,region,West Coast less California,EMD_EPD2D_PTE_R5XCA_DPG,2026-12-14
+Nevada,NV,nevada,5,3.916,region,West Coast less California,EMM_EPMR_PTE_R5XCA_DPG,5.35,region,West Coast less California,EMD_EPD2D_PTE_R5XCA_DPG,2026-12-14
+Oregon,OR,oregon,5,3.916,region,West Coast less California,EMM_EPMR_PTE_R5XCA_DPG,5.35,region,West Coast less California,EMD_EPD2D_PTE_R5XCA_DPG,2026-12-14
+Washington,WA,washington,5,4.136,state,Washington,EMM_EPMR_PTE_SWA_DPG,5.35,region,West Coast less California,EMD_EPD2D_PTE_R5XCA_DPG,2026-12-14
