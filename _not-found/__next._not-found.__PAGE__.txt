@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[42457,["/_next/static/chunks/0sw8ue0xtq328.js","/_next/static/chunks/1luiqat70sapo.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"shell","style":{"padding":"3rem 1.5rem"},"children":[["$","h1",null,{"style":{"fontFamily":"DM Serif Display, serif"},"children":"Page not found"}],["$","p",null,{"children":["There is no page at this address. The ",["$","a",null,{"href":"/","children":"homepage"}],"has this week's EIA gasoline price for every state, and the ",["$","a",null,{"href":"/diesel/","children":"diesel page"}]," has on-highway diesel by EIA region."]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"95-0Bn3l-QKmqbTQ0laor"}
+4:null
